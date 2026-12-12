@@ -1,0 +1,5 @@
+2026-12-12 09:14:03 INFO api-gateway - Server started on port 8080
+2026-12-12 09:14:07 INFO auth-service - User login successful for user_id=1042
+2026-12-12 09:14:12 WARN api-gateway - Request latency exceeded threshold: 1.2s
+2026-12-12 09:14:18 ERROR payments - Payment authorization failed for order_id=ORD-5831
+2026-12-12 09:14:25 INFO api-gateway - Health check passed
